@@ -1,0 +1,6 @@
+[
+  "tests/test_core.py::test_hash",
+  "tests/test_core.py::test_module_parser",
+  "tests/test_core.py::test_process_inventory_handles_missing_root",
+  "tests/test_core.py::test_snapshot_diff_detects_added_module"
+]
